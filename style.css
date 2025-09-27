@@ -194,6 +194,27 @@ body {
   background: #fad4d4;
   border-radius: 5px;
 }
+.skew {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+.skew img {
+  width: 100px;
+  height: auto;
+  animation: skewcal 2s infinite alternate;
+}
+@keyframes skewcal {
+  0% {
+    transform: rotate(130deg);
+  }
+  100% {
+    transform: rotate(720deg);
+  }
+}
+.skew img:hover {
+  animation-play-state: paused;
+}
 .option-left a {
   text-decoration: none;
   color: black;
